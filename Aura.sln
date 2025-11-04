@@ -122,6 +122,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.UHT", "..\..\..\U
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuraModuleRules", "Intermediate\Build\BuildRulesProjects\AuraModuleRules\AuraModuleRules.csproj", "{E495781A-7942-3ADE-BAD0-D2015277BF9A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarketplaceRules", "..\..\..\UE_5.6\Engine\Intermediate\Build\BuildRulesProjects\MarketplaceRules\MarketplaceRules.csproj", "{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UE5ProgramRules", "..\..\..\UE_5.6\Engine\Intermediate\Build\BuildRulesProjects\UE5ProgramRules\UE5ProgramRules.csproj", "{1CA8BBBB-C4A8-3965-9018-24625C203CC4}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UE5Rules", "..\..\..\UE_5.6\Engine\Intermediate\Build\BuildRulesProjects\UE5Rules\UE5Rules.csproj", "{57B3B92C-5AF0-3D67-A297-F23472DFB7DB}"
@@ -2179,6 +2181,46 @@ Global
 		{E495781A-7942-3ADE-BAD0-D2015277BF9A}.Shipping|Win64-arm64.Build.0 = Development|Any CPU
 		{E495781A-7942-3ADE-BAD0-D2015277BF9A}.Shipping|Win64-arm64ec.ActiveCfg = Development|Any CPU
 		{E495781A-7942-3ADE-BAD0-D2015277BF9A}.Shipping|Win64-arm64ec.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame Editor|IOS.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame Editor|IOS.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame Editor|Win64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame Editor|Win64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame Editor|Win64-arm64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame Editor|Win64-arm64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame Editor|Win64-arm64ec.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame Editor|Win64-arm64ec.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame|IOS.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame|IOS.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame|Win64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame|Win64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame|Win64-arm64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame|Win64-arm64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame|Win64-arm64ec.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.DebugGame|Win64-arm64ec.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development Editor|IOS.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development Editor|IOS.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development Editor|Win64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development Editor|Win64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development Editor|Win64-arm64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development Editor|Win64-arm64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development Editor|Win64-arm64ec.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development Editor|Win64-arm64ec.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development|IOS.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development|IOS.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development|Win64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development|Win64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development|Win64-arm64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development|Win64-arm64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development|Win64-arm64ec.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Development|Win64-arm64ec.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Shipping|IOS.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Shipping|IOS.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Shipping|Win64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Shipping|Win64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Shipping|Win64-arm64.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Shipping|Win64-arm64.Build.0 = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Shipping|Win64-arm64ec.ActiveCfg = Development|Any CPU
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F}.Shipping|Win64-arm64ec.Build.0 = Development|Any CPU
 		{1CA8BBBB-C4A8-3965-9018-24625C203CC4}.DebugGame Editor|IOS.ActiveCfg = Development|Any CPU
 		{1CA8BBBB-C4A8-3965-9018-24625C203CC4}.DebugGame Editor|IOS.Build.0 = Development|Any CPU
 		{1CA8BBBB-C4A8-3965-9018-24625C203CC4}.DebugGame Editor|Win64.ActiveCfg = Development|Any CPU
@@ -2318,6 +2360,7 @@ Global
 		{47087109-7F2B-3C47-8EA9-760E8014A996} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
 		{6A251F0A-3B4A-30E9-A50F-1511632CCB1D} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
 		{E495781A-7942-3ADE-BAD0-D2015277BF9A} = {C2F57ECE-B26F-39D8-BDA7-C1D40BD8F180}
+		{0408AB75-839C-36D2-B2EC-A69AFADAFC4F} = {C2F57ECE-B26F-39D8-BDA7-C1D40BD8F180}
 		{1CA8BBBB-C4A8-3965-9018-24625C203CC4} = {C2F57ECE-B26F-39D8-BDA7-C1D40BD8F180}
 		{57B3B92C-5AF0-3D67-A297-F23472DFB7DB} = {C2F57ECE-B26F-39D8-BDA7-C1D40BD8F180}
 	EndGlobalSection
